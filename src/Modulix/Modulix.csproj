@@ -6,7 +6,7 @@
 
   <PropertyGroup>
     <PackageId>Modulix</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <PackageVersion>$(Version)</PackageVersion>
     <PackageTags>DependencyInjection</PackageTags>
     <Description>Modular service registration for .NET.</Description>
