@@ -13,9 +13,9 @@ public class ModuleTest
 
         services.AddScoped<GlobalService>();
 
-        services.AddModule(options =>
+        services.AddModule(module =>
         {
-            options
+            module
                 .ConfigureServices((sp, services) =>
                 {
                     services.AddScoped<ExposedService>();
@@ -50,9 +50,9 @@ public class ModuleTest
 
         services.AddScoped<GlobalService>();
 
-        services.AddModule(options =>
+        services.AddModule(module =>
         {
-            options
+            module
                 .ConfigureServices((sp, services) =>
                 {
                     services.AddScoped<ExposedService>();
@@ -89,9 +89,9 @@ public class ModuleTest
 
         services.AddScoped<GlobalService>();
 
-        services.AddModule(options =>
+        services.AddModule(module =>
         {
-            options
+            module
                 .ConfigureServices((sp, services) =>
                 {
                     services.AddScoped<ExposedService>();

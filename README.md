@@ -21,9 +21,9 @@ dotnet add package Modulix
 Use the extension method `AddModule` to register a module.
 
 ```dotnet
-services.AddModule(builder =>
+services.AddModule(module =>
 {
-    builder
+    module
         .ConfigureServices(services =>
         {
             services.AddSingleton<MyService>();
