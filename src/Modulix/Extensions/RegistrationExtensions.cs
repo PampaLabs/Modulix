@@ -9,6 +9,17 @@ public static class RegistrationExtensions
     /// Adds a service module to the service collection with the specified configuration.
     /// </summary>
     /// <param name="services">The service collection to add the module to.</param>
+    /// <param name="configuration">The module configuration.</param>
+    /// <returns>The updated service collection.</returns>
+    public static IServiceCollection AddModule(this IServiceCollection services, IServiceModuleConfiguration configuration)
+    {
+        return AddModule(services, module => configuration.Configure(module));
+    }
+
+    /// <summary>
+    /// Adds a service module to the service collection with the specified configuration.
+    /// </summary>
+    /// <param name="services">The service collection to add the module to.</param>
     /// <param name="optionsAction">An action to configure the module options.</param>
     /// <returns>The updated service collection.</returns>
     public static IServiceCollection AddModule(this IServiceCollection services, Action<ServiceModuleOptionsBuilder> optionsAction)
